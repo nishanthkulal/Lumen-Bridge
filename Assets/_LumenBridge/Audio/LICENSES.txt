@@ -1,0 +1,12 @@
+Lumen Bridge — Audio & Font Licenses
+======================================
+
+1. Music & Sound Effects (Assets/_LumenBridge/Audio/)
+   - All music tracks (mus_title, mus_bedroom, mus_rooftops, mus_dreamsky)
+     and sound effects (sfx_*) were procedurally synthesized specifically for
+     Lumen Bridge using original Python/NumPy DSP synthesis.
+   - License: CC0 1.0 Universal (Public Domain Dedication).
+
+2. Fonts (Assets/_LumenBridge/Art/UI/Fonts/)
+   - Baloo 2: SIL Open Font License 1.1 (Google Fonts)
+   - Nunito: SIL Open Font License 1.1 (Google Fonts)

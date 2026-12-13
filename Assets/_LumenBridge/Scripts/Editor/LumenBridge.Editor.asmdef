@@ -1,0 +1,28 @@
+{
+  "name": "LumenBridge.Editor",
+  "rootNamespace": "LumenBridge.Editor",
+  "references": [
+    "LumenBridge.Runtime",
+    "com.portfolio.core",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "Unity.TextMeshPro.Editor",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Universal.2D.Runtime",
+    "Unity.2D.Tilemap.Extras",
+    "Unity.2D.Tilemap.Extras.Editor",
+    "UnityEngine.UI",
+    "UnityEditor.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

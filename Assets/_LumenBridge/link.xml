@@ -1,0 +1,8 @@
+<linker>
+    <assembly fullname="LumenBridge.Runtime" preserve="all"/>
+    <assembly fullname="com.portfolio.core" preserve="all"/>
+    <assembly fullname="UnityEngine.CoreModule">
+        <type fullname="UnityEngine.GameObject" preserve="all"/>
+    </assembly>
+    <assembly fullname="UnityEngine.InputSystem" preserve="all"/>
+</linker>

@@ -1,0 +1,10 @@
+{
+  "name": "com.portfolio.core",
+  "version": "1.0.0",
+  "displayName": "Portfolio Core",
+  "description": "Reusable events, scene loading, atomic save, audio pooling, object pooling, safe area, and UI theme services.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  }
+}

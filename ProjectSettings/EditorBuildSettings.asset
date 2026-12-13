@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Core.unity
+    guid: c29b31fe86b26d142a74117316d08f73
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Title.unity
+    guid: c89550c31f38b9143b5a41f6d212fc9f
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/LevelMap.unity
+    guid: fe69199618bcd7c468bab3b1e3e7d539
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L01.unity
+    guid: df5e4cf75b6fa9c4fbb8e039d4b0cc7c
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L02.unity
+    guid: 00bffc11cceee3146a205bf0acb7722f
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L03.unity
+    guid: 7bd06832c474ee742ab6c050341c3db3
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L04.unity
+    guid: 37e9af714dd668044ae03e16608bd553
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L05.unity
+    guid: 8c00d09bca91ceb47b6def4518e4d7db
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L06.unity
+    guid: 5018d1667721a2f4ca94a6d3264e2e23
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L07.unity
+    guid: a33adb04fe4e6b040a135a52532fb49f
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L08.unity
+    guid: 6c080c4525474ec4cbdb003ff989145b
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L09.unity
+    guid: 93c127dfbef75314d94b1472a067817c
+  - enabled: 1
+    path: Assets/_LumenBridge/Scenes/Levels/L10.unity
+    guid: bbf66d737b92a174ea7c2209ed93d02d
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
